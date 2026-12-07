@@ -1,0 +1,1 @@
+This codebase is a hundred single-file repos pretending to be a portfolio, with no tests, no docs, and a README that lies about all three.
